@@ -1,5 +1,6 @@
 # Sistemas Operativos 
-2021-1
+
+##2021-1
 
 [César Pedraza Bonilla](http://dis.unal.edu.co/~capedrazab/)
 
@@ -17,27 +18,27 @@
 
 ### Procesos
 *  Procesos. Descripción y control 
-    * [fork-test](https://github.com/capedrazab/os-20201/blob/master/fork_test.c)
+    * [fork-test](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos/fork_test.c)
 
 *  Comunicación de procesos
     * Archivos
-    * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20201/blob/master/pipes_parented.c)
+    * Tuberías - procesos emparentados [src](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos/pipes_parented.c)
     * Memoria Compartida 
-        * Procesos emparentados [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem.c)
-        * Procesos no Emparentados RD [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem_nonParented_reader.c)
-        * Procesos no emparentados WR [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem_nonParented_writer.c)
+        * Procesos emparentados [src](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos/sharedMem.c)
+        * Procesos no Emparentados RD [src](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos/sharedMem_nonParented_reader.c)
+        * Procesos no emparentados WR [src](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos/sharedMem_nonParented_writer.c)
     * Paso de mensajes
 
-*  Hilos - [pdf](https://github.com/capedrazab/os-20201/blob/master/hilos.pdf)
-    [src](https://github.com/capedrazab/os-20201/blob/master/hilosTest.c)
+*  Hilos - [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//hilos.pdf)
+    [src](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//hilosTest.c)
 
 *  Sincronización entre procesos. Transacciones atómicas
-    * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20201/blob/master/taller-concurrencia.pdf)
-    * Taller de mutex [pdf](https://github.com/capedrazab/os-20201/blob/master/guia_mutex.pdf)
-    * Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20201/blob/master/guia_mutex_cond.pdf)
+    * Taller de concurrencia - semáforos [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//taller-concurrencia.pdf)
+    * Taller de mutex [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//guia_mutex.pdf)
+    * Taller de mutex condicional - semáforos [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//guia_mutex_cond.pdf)
 
 *  Scheduling
-    * Scheduling [pdf](https://github.com/capedrazab/os-20201/blob/master/scheduling.pdf)
+    * Scheduling [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//scheduling.pdf)
 
 
 
@@ -45,7 +46,7 @@
 *  Asignación dinámica de memoria
 *  Memoria principal
 *  Memoria virtual. Memoria de usuario. Memoria de kernel
-    * Memoria [pdf](https://github.com/capedrazab/os-20201/blob/master/tema3_memoria.pdf)
+    * Memoria [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//tema3_memoria.pdf)
 
 
 
@@ -85,7 +86,7 @@
 ## Material adcicional
 
 * Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
-* Notebook repaso C - pi [ipynb](https://github.com/capedrazab/os-20201/blob/master/c%20review.ipynb) 
+* Notebook repaso C - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/2021/os/procesos//c%20review.ipynb) 
 
 * [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)
 
